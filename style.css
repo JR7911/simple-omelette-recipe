@@ -1,0 +1,76 @@
+body {
+  font-family: 'Outfit', sans-serif;
+  background-color:hsl(30, 54%, 90%);
+  color: #333;
+  margin-top: 20px;
+  line-height: 1.8;
+}
+.card {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+  max-width: 700px;
+  margin: 20px auto;
+}
+.preparation {
+  background-color:  hsl(330, 100%, 98%);
+  padding: 10px 20px;
+  margin-top: 20px;
+}
+h1 {
+  font-family: 'Young Serif', serif;
+  color: #2c2c2c;
+}
+h2 {
+  color: hsl(332, 51%, 32%);
+  font-size: 1.8rem;
+}
+.ingredients  {
+  color:  hsl(14, 45%, 36%);
+}
+.instructions {
+    color:  hsl(14, 45%, 36%);
+}
+h3 {
+  color:  hsl(14, 45%, 36%);
+}
+img {  
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 20px;
+  border-radius: 12px;
+}
+p {
+  line-height: 1.8;
+  color: #5c5c5c;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+table tr {
+  border-bottom: 1px solid #e8e8e8;
+}
+
+table th {
+  text-align: left;
+  padding: 15px 0;
+  font-weight: 600;
+  color: #5c5c5c;
+}
+
+table td {
+  text-align: left;
+  padding: 15px 0;
+  color: hsl(14, 45%, 36%);
+  font-weight: 700
+  }
+  
+p {
+  line-height: 1.6;
+}
